@@ -1,3 +1,3 @@
 Welcome to the CodeHelps wiki!
 
-[Create Pivot Like Table]
+[[Create Pivot Like Table#]]
